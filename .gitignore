@@ -1,0 +1,6 @@
+# Artefatos de compilação
+*.o
+lsmhuffman
+
+# Arquivos gerados pelo programa
+*.restored
