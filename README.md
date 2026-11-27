@@ -278,7 +278,7 @@ cc -std=c99 exemplo.c Huffman.c NodeList.c HuffmanUtil.c -o exemplo
 
 - Em textos muito pequenos o `.PAC` pode ficar **maior** que o original, porque precisa
   guardar a tabela de palavras (o `padre.txt` de 52 bytes vira 97). Em textos maiores a
-  compactação aparece: `balada.txt` 2.280 → 881 bytes (61%); um texto de 2,8 MB vira
+  compactação aparece: `cancao_exilio.txt` 713 → 634 bytes (11%); um texto de 2,8 MB vira
   739 KB (74%).
 - O programa aceita qualquer arquivo, inclusive binário, e a restauração é exata, mas a
   compactação por palavras só funciona bem em texto.
